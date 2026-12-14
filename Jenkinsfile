@@ -3,6 +3,7 @@ pipeline{
   environment{
     REGISTRY="localhost:5000"
     IMAGE_NAME="abh-app"
+  }
     stages{
       stage("1.check source code"){
         steps{
