@@ -30,3 +30,4 @@ pipeline{
         echo 'pipeline succeeded'
       }
     }
+  }
