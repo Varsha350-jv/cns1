@@ -22,7 +22,7 @@ pipeline{
       }
       stage("4.push"){
         steps{
-          bat'"C:\\Users\\VARSHA V\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push %REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER% .'
+          bat'"C:\\Users\\VARSHA V\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push %REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER% '
         }
       }
     }
